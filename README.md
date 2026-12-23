@@ -2,7 +2,7 @@
 
 This program models a simple music app with three classes: `Artist`, `Song`, and `Playlist`. An artist cannot be changed after creation, a song belongs to one artist and tracks plays and likes, and a playlist stores songs in an array. The same song object can be in multiple playlists, so playing it in one updates its plays everywhere.
 
-![Class diagram](docs/classes.png)
+![Class diagram](docs/classes.jpeg)
 
 ## Compile and Run
 
