@@ -25,4 +25,4 @@ In Song, I wrote new Artist(null, null, 0); without assigning it to this.artist,
 
 
 `AI USe`
-I used Gemini to explain the assignment and OOP concepts and help write the UML diagram draft.
+I used Gemini to understand the assignment and OOP concepts and help write the UML diagram draft.
